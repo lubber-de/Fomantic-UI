@@ -1,132 +1,167 @@
 {
-    "$schema": "https://biomejs.dev/schemas/2.6.5/schema.json",
-    "vcs": {
-        "enabled": true,
-        "clientKind": "git",
-        "useIgnoreFile": true
-    },
-    "files": {
-        "includes": [
-            "**",
-            "!**/.*",
-            "!**/*.json",
-            "!**/*.md",
-            "!**/*.yml",
-            "!**/dist",
-            "!**/types",
-            "!**/examples",
-            "!**/test",
-            "*.less",
-            "*.overrides",
-            "*.variables"
-        ]
-    },
-    "formatter": {
-        "enabled": true,
-        "formatWithErrors": false,
-        "indentStyle": "space",
-        "indentWidth": 4,
-        "lineEnding": "auto",
-        "attributePosition": "auto",
-        "bracketSameLine": false,
-        "bracketSpacing": true,
-        "expand": "auto",
-        "useEditorconfig": true
-    },
-    "linter": {
-        "enabled": true,
-        "rules": {
-            "preset": "none",
-            "complexity": {
-                "noBannedTypes": "off",
-                "useDateNow": "error"
-            },
-            "correctness": {
-                "noInvalidDirectionInLinearGradient": "error",
-                "noInvalidGridAreas": "error",
-                "noInvalidUseBeforeDeclaration": "off",
-                "noMissingVarFunction": "error",
-                "noUnknownMediaFeatureName": "error",
-                "noUnknownProperty": "error",
-                "noUnknownPseudoClass": "error",
-                "noUnknownPseudoElement": "error",
-                "noUnknownTypeSelector": "error",
-                "noUnknownUnit": "error",
-                "noUnmatchableAnbSelector": "error",
-                "noUnusedVariables": "off"
-            },
-            "style": {
-                "noIncrementDecrement": "off",
-                "noNegationElse": "off",
-                "noNestedTernary": "off",
-                "noParameterAssign": "off",
-                "useBlockStatements": "error",
-                "useGlobalThis": "off",
-                "useTemplate": "off",
-                "useThisInClassMethods": "off"
-            },
-            "suspicious": {
-                "noConsole": "off",
-                "noDebugger": "error",
-                "noDoubleEquals": {
-                    "level": "off",
-                    "options": {
-                        "ignoreNull": false
-                    }
-                },
-                "noDuplicateAtImportRules": "error",
-                "noDuplicateCustomProperties": "error",
-                "noDuplicateFontNames": "error",
-                "noDuplicateProperties": "error",
-                "noDuplicateSelectorsKeyframeBlock": "error",
-                "noEmptySource": "error",
-                "noExplicitAny": "off",
-                "noImportantInKeyframe": "error",
-                "noIrregularWhitespace": "error",
-                "noShadow": "off",
-                "noShorthandPropertyOverrides": "error",
-                "noUnknownAtRules": "error"
-            }
+  "$schema": "https://biomejs.dev/schemas/2.6.5/schema.json",
+  "vcs": {
+    "enabled": true,
+    "clientKind": "git",
+    "useIgnoreFile": true
+  },
+  "files": {
+    "includes": [
+      "**/*.js",
+      "**/*.ts",
+      "!dist",
+      "!examples/assets/library",
+      "!test/coverage",
+      "!test/helpers"
+    ]
+  },
+  "formatter": {
+    "enabled": false
+  },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "preset": "none",
+      "complexity": {
+        "noBannedTypes": "off",
+        "noForEach": "error",
+        "noUselessCatch": "error",
+        "noUselessConstructor": "error",
+        "noUselessContinue": "error",
+        "noUselessLabel": "error",
+        "noUselessRename": "error",
+        "noUselessStringConcat": "error",
+        "noUselessTernary": "error",
+        "noUselessThisAlias": "error",
+        "noUselessUndefinedInitialization": "error",
+        "useDateNow": "error",
+        "useFlatMap": "error",
+        "useIndexOf": "error",
+        "useLiteralKeys": "error",
+        "useNumericLiterals": "error"
+      },
+      "correctness": {
+        "noConstantCondition": "error",
+        "noConstAssign": "error",
+        "noConstructorReturn": "error",
+        "noEmptyCharacterClassInRegex": "error",
+        "noEmptyPattern": "error",
+        "noGlobalObjectCalls": "error",
+        "noInnerDeclarations": "error",
+        "noInvalidBuiltinInstantiation": "error",
+        "noInvalidConstructorSuper": "error",
+        "noInvalidDirectionInLinearGradient": "error",
+        "noInvalidGridAreas": "error",
+        "noInvalidUseBeforeDeclaration": "off",
+        "noMissingVarFunction": "error",
+        "noNonoctalDecimalEscape": "error",
+        "noPrecisionLoss": "error",
+        "noSetterReturn": "error",
+        "noSwitchDeclarations": "error",
+        "noUnknownMediaFeatureName": "error",
+        "noUnknownProperty": "error",
+        "noUnknownPseudoClass": "error",
+        "noUnknownPseudoElement": "error",
+        "noUnknownTypeSelector": "error",
+        "noUnknownUnit": "error",
+        "noUnmatchableAnbSelector": "error",
+        "noUnreachable": "error",
+        "noUnreachableSuper": "error",
+        "noUnsafeFinally": "error",
+        "noUnsafeOptionalChaining": "error",
+        "noUnusedImports": "error",
+        "noUnusedLabels": "error",
+        "noUnusedVariables": "off",
+        "useIsNan": "error",
+        "useParseIntRadix": "error",
+        "useValidForDirection": "error",
+        "useYield": "error"
+      },
+      "security": {
+        "noGlobalEval": "error"
+      },
+      "style": {
+        "noIncrementDecrement": "off",
+        "noNegationElse": "off",
+        "noNestedTernary": "off",
+        "noParameterAssign": "off",
+        "noUselessElse": "error",
+        "noYodaExpression": "error",
+        "useArrayLiterals": "error",
+        "useBlockStatements": "error",
+        "useConst": "error",
+        "useDefaultParameterLast": "error",
+        "useExponentiationOperator": "error",
+        "useForOf": "error",
+        "useGlobalThis": "off",
+        "useShorthandAssign": "error",
+        "useShorthandFunctionType": "error",
+        "useSingleVarDeclarator": "error",
+        "useTemplate": "off",
+        "useThisInClassMethods": "off",
+        "useThrowOnlyError": "error"
+      },
+      "suspicious": {
+        "noAsyncPromiseExecutor": "error",
+        "noCatchAssign": "error",
+        "noClassAssign": "error",
+        "noCompareNegZero": "error",
+        "noConfusingLabels": "error",
+        "noConsole": "off",
+        "noControlCharactersInRegex": "error",
+        "noDebugger": "error",
+        "noDoubleEquals": {
+          "level": "off",
+          "options": {
+            "ignoreNull": false
+          }
         },
-        "includes": [
-            "**",
-            "!**/.*",
-            "!examples",
-            "!test/coverage",
-            "!test/helpers",
-            "!dist"
-        ]
+        "noDuplicateAtImportRules": "error",
+        "noDuplicateCase": "error",
+        "noDuplicateClassMembers": "error",
+        "noDuplicateCustomProperties": "error",
+        "noDuplicateElseIf": "error",
+        "noDuplicateFontNames": "error",
+        "noDuplicateObjectKeys": "error",
+        "noDuplicateParameters": "error",
+        "noDuplicateProperties": "error",
+        "noDuplicateSelectorsKeyframeBlock": "error",
+        "noEmptySource": "error",
+        "noExplicitAny": "off",
+        "noFallthroughSwitchClause": "error",
+        "noFunctionAssign": "error",
+        "noGlobalAssign": "error",
+        "noGlobalIsFinite": "error",
+        "noGlobalIsNan": "error",
+        "noImportantInKeyframe": "error",
+        "noImportAssign": "error",
+        "noIrregularWhitespace": "error",
+        "noLabelVar": "error",
+        "noMisleadingCharacterClass": "error",
+        "noRedeclare": "error",
+        "noSelfCompare": "error",
+        "noShadow": "off",
+        "noShorthandPropertyOverrides": "error",
+        "noSparseArray": "error",
+        "noThenProperty": "error",
+        "noUnknownAtRules": "error",
+        "noUnsafeNegation": "error",
+        "noVar": "error",
+        "useGetterReturn": "error",
+        "useIsArray": "error",
+        "useNamespaceKeyword": "error"
+      }
     },
-    "javascript": {
-        "formatter": {
-            "quoteProperties": "asNeeded",
-            "trailingCommas": "es5",
-            "semicolons": "always",
-            "lineWidth": 90,
-            "arrowParentheses": "always",
-            "bracketSameLine": false,
-            "quoteStyle": "single",
-            "bracketSpacing": true
-        },
-        "globals": ["jQuery"]
-    },
-    "css": {
-        "formatter": {
-            "quoteStyle": "single"
-        }
-    },
-    "html": {
-        "formatter": {
-            "indentScriptAndStyle": false,
-            "selfCloseVoidElements": "always"
-        }
-    },
-    "assist": {
-        "enabled": true,
-        "actions": {
-            "source": {
-                "organizeImports": "on"
-            }
-        }
-    }
+    "includes": [
+      "**"
+    ]
+  },
+  "javascript": {
+    "globals": [
+      "jQuery"
+    ]
+  },
+  "assist": {
+    "enabled": false
+  }
 }
