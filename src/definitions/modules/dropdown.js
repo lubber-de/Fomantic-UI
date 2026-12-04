@@ -1943,8 +1943,8 @@
                                 } else {
                                     if (group.length !== oldGroup.length || group[0] !== oldGroup[0]) {
                                         values.push({
-                                            type: 'header',
-                                            divider: settings.headerDivider,
+                                            type: 'heading',
+                                            divider: settings.headingDivider,
                                             name: group.attr('label') || '',
                                         });
                                         oldGroup = group;
@@ -3721,7 +3721,7 @@
         duration: 200, // duration of transition
         displayType: false, // displayType of transition
 
-        headerDivider: true, // whether option headers should have an additional divider line underneath when converted from <select> <optgroup>
+        headingDivider: true, // whether option headings should have an additional divider line underneath when converted from <select> <optgroup>
 
         collapseOnActionable: true, // whether the dropdown should collapse upon selection of an actionable item
         collapseOnClearable: false, // whether the dropdown should collapse upon clicking the clearable icon
@@ -3811,8 +3811,8 @@
             alt: 'alt', // optional alt text for image
             icon: 'icon', // optional icon name
             iconClass: 'iconClass', // optional individual class for icon (for example, to use a flag instead)
-            class: 'class', // optional individual class for item/header
-            divider: 'divider', // optional divider append for group headers
+            class: 'class', // optional individual class for item/heading
+            divider: 'divider', // optional divider append for group headings
             actionable: 'actionable', // optional actionable item
         },
 
@@ -3831,7 +3831,7 @@
 
         selector: {
             addition: '.addition',
-            divider: '.divider, .header',
+            divider: '.divider, .heading',
             dropdown: '.ui.dropdown',
             hidden: '.hidden',
             icon: '> .dropdown.icon',
@@ -3881,7 +3881,7 @@
             clearable: 'clearable',
             noselection: 'noselection',
             delete: 'delete',
-            header: 'header',
+            heading: 'heading',
             divider: 'divider',
             groupIcon: '',
             unfilterable: 'unfilterable',
@@ -3989,11 +3989,11 @@
                         html += '</span>';
                     }
                     html += '</div>';
-                } else if (itemType === 'header') {
+                } else if (itemType === 'heading') {
                     const groupName = option[fields.name] || '';
                     const groupIcon = option[fields.icon] || className.groupIcon;
                     if (groupName !== '' || groupIcon !== '') {
-                        html += '<div class="' + escape(option[fields.class] || className.header) + '">';
+                        html += '<div class="' + escape(option[fields.class] || className.heading) + '">';
                         if (groupIcon !== '') {
                             html += '<i class="' + escape(groupIcon + ' ' + (option[fields.iconClass] || className.icon)) + '"></i>';
                         }

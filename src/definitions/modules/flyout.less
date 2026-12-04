@@ -78,16 +78,16 @@
 }
 
 /* --------------
-   Header
+   Heading
 --------------- */
-.ui.flyout > .header {
+.ui.flyout > .heading {
     display: block;
-    background: @headerBackground;
-    margin: @headerMargin;
-    padding: @headerPadding;
-    box-shadow: @headerBoxShadow;
-    color: @headerColor;
-    border-bottom: @headerBorder;
+    background: @headingBackground;
+    margin: @headingMargin;
+    padding: @headingPadding;
+    box-shadow: @headingBoxShadow;
+    color: @headingColor;
+    border-bottom: @headingBorder;
 }
 
 /* --------------
@@ -107,19 +107,19 @@
 }
 .ui.flyout.left > .content,
 .ui.flyout.right > .content {
-    min-height: @contentMinHeightWithoutHeader;
+    min-height: @contentMinHeightWithoutHeading;
 }
-.ui.flyout.left > .header + .content,
-.ui.flyout.right > .header + .content {
+.ui.flyout.left > .heading + .content,
+.ui.flyout.right > .heading + .content {
     min-height: @contentMinHeight;
 }
 & when(@variationFlyoutScrolling) {
     .ui.flyout.left > .scrolling.content,
     .ui.flyout.right > .scrolling.content {
-        max-height: @scrollingContentMaxHeightWithoutHeader;
+        max-height: @scrollingContentMaxHeightWithoutHeading;
     }
-    .ui.flyout.left > .header + .scrolling.content,
-    .ui.flyout.right > .header + .scrolling.content {
+    .ui.flyout.left > .heading + .scrolling.content,
+    .ui.flyout.right > .heading + .scrolling.content {
         max-height: @scrollingContentMaxHeight;
     }
 
@@ -168,11 +168,11 @@
     }
 }
 & when (@variationFlyoutBasic) {
-    .ui.ui.flyout > .basic.header,
+    .ui.ui.flyout > .basic.heading,
     .ui.ui.flyout > .basic.actions {
         background-color: transparent;
     }
-    .ui.flyout > .basic.header {
+    .ui.flyout > .basic.heading {
         border-bottom: none;
     }
 }
@@ -414,10 +414,10 @@ body.pushable > .pusher {
         }
     }
 
-    .ui.flyout.inverted > .header,
+    .ui.flyout.inverted > .heading,
     .ui.flyout.inverted > .content {
         background: @invertedBackground;
-        color: @invertedHeaderColor;
+        color: @invertedHeadingColor;
     }
     .ui.flyout.inverted > .actions {
         background: @invertedActionBackground;
@@ -649,6 +649,11 @@ body.pushable > .pusher {
     .ui.visible.overlay.flyout ~ .fixed,
     .ui.visible.overlay.flyout ~ .pusher {
         transform: none !important;
+    }
+}
+
+& when (@variationHeadingLegacyHeader) {
+    .header:extend(.heading all) {
     }
 }
 

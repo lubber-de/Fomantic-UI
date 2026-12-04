@@ -1363,7 +1363,7 @@
         },
 
         selector: {
-            title: '> .header',
+            title: '> .heading',
             content: '> .content',
             actions: '> .actions',
             close: '> .close',
@@ -1393,7 +1393,7 @@
             close: 'close icon',
             button: 'ui button',
             modal: 'ui modal',
-            title: 'header',
+            title: 'heading',
             content: 'content',
             actions: 'actions',
             template: 'ui tiny modal',

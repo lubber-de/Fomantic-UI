@@ -180,15 +180,15 @@
   Menu Divider
 --------------- */
 
-.ui.dropdown .menu > .header {
-    margin: @menuHeaderMargin;
-    padding: @menuHeaderPadding;
-    font-weight: @menuHeaderFontWeight;
-    text-transform: @menuHeaderTextTransform;
+.ui.dropdown .menu > .heading {
+    margin: @menuHeadingMargin;
+    padding: @menuHeadingPadding;
+    font-weight: @menuHeadingFontWeight;
+    text-transform: @menuHeadingTextTransform;
 }
-.ui.dropdown .menu > .header:not(.ui) {
-    color: @menuHeaderColor;
-    font-size: @menuHeaderFontSize;
+.ui.dropdown .menu > .heading:not(.ui) {
+    color: @menuHeadingColor;
+    font-size: @menuHeadingFontSize;
 }
 .ui.dropdown .menu > .divider {
     border-top: @menuDividerBorder;
@@ -205,7 +205,7 @@
     margin: @menuInputMargin;
     min-width: @menuInputMinWidth;
 }
-.ui.dropdown .menu > .header + .input {
+.ui.dropdown .menu > .heading + .input {
     margin-top: 0;
 }
 .ui.dropdown .menu > .input@{notTransparent} input {
@@ -1915,9 +1915,9 @@ select.ui.dropdown {
         color: @invertedSelectedColor;
     }
 
-    .ui.dropdown .inverted.menu > .header,
-    .ui.inverted.dropdown .menu > .header {
-        color: @invertedMenuHeaderColor;
+    .ui.dropdown .inverted.menu > .heading,
+    .ui.inverted.dropdown .menu > .heading {
+        color: @invertedMenuHeadingColor;
     }
 
     .ui.inverted.dropdown > .text > .description,
@@ -2082,6 +2082,11 @@ select.ui.dropdown {
                 background: @invertedSelectedBackground;
             }
         }
+    }
+}
+
+& when (@variationHeadingLegacyHeader) {
+    .header:extend(.heading all) {
     }
 }
 

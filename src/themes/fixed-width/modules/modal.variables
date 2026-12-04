@@ -16,7 +16,7 @@
 @modalLargeRatio: 1.2;
 
 /* Derived Responsive Sizes */
-@modalSmallHeaderSize: 1.3em;
+@modalSmallHeadingSize: 1.3em;
 @modalSmallComputerWidth: (@modalComputerWidth * @modalSmallRatio);
 @modalSmallLargeMonitorWidth: (@modalLargeMonitorWidth * @modalSmallRatio);
 @modalSmallWidescreenMonitorWidth: (@modalWidescreenMonitorWidth * @modalSmallRatio);
@@ -25,7 +25,7 @@
 @modalSmallLargeMonitorMargin: 0 0 0 -(@modalSmallLargeMonitorWidth / 2);
 @modalSmallWidescreenMonitorMargin: 0 0 0 -(@modalSmallWidescreenMonitorWidth / 2);
 
-@modalLargeHeaderSize: 1.3em;
+@modalLargeHeadingSize: 1.3em;
 @modalLargeComputerWidth: (@modalComputerWidth * @modalLargeRatio);
 @modalLargeLargeMonitorWidth: (@modalLargeMonitorWidth * @modalLargeRatio);
 @modalLargeWidescreenMonitorWidth: (@modalWidescreenMonitorWidth * @modalLargeRatio);

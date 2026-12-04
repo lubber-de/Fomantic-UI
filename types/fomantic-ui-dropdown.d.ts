@@ -469,10 +469,10 @@ declare namespace FomanticUI {
         displayType: false | string;
 
         /**
-         * Whether option headers should have an additional divider line underneath when converted from '<select><optgroup>'.
+         * Whether option headings should have an additional divider line underneath when converted from '<select><optgroup>'.
          * @default true
          */
-        headerDivider: boolean;
+        headingDivider: boolean;
 
         /**
          * Whether the dropdown should collapse upon selection of an actionable item.
@@ -673,7 +673,7 @@ declare namespace FomanticUI {
 
                 /**
                  * generates dropdown from select values
-                 * @default function(message, type, header)
+                 * @default function(message, type, heading)
                  */
                 dropdown: (select: {placeholder?: string, values: {[key: string]: string}}, settings: DropdownSettings) => string;
 
@@ -734,7 +734,7 @@ declare namespace FomanticUI {
                 addition: string;
 
                 /**
-                 * @default '.divider, .header'
+                 * @default '.divider, .heading'
                  */
                 divider: string;
 
@@ -966,9 +966,9 @@ declare namespace FomanticUI {
                 delete: string;
 
                 /**
-                 * @default 'header'
+                 * @default 'heading'
                  */
-                header: string;
+                heading: string;
 
                 /**
                  * @default 'divider'
@@ -1144,13 +1144,13 @@ declare namespace FomanticUI {
                 iconClass: string;
 
                 /**
-                 * Optional individual class for item/header
+                 * Optional individual class for item/heading
                  * @default 'class'
                  */
                 class: string;
 
                 /**
-                 * Optional divider append for group headers
+                 * Optional divider append for group headings
                  * @default 'divider'
                  */
                 divider: string;

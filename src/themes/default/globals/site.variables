@@ -31,7 +31,7 @@
     "Segoe UI Symbol",
     "Noto Color Emoji";
 
-@headerFont: @fontName, @fallbackFonts;
+@headingFont: @fontName, @fallbackFonts;
 @pageFont: @fontName, @fallbackFonts;
 
 @fontDisplay: swap;
@@ -168,8 +168,8 @@
   Page Heading
 --------------- */
 
-@headerFontWeight: @bold;
-@headerLineHeight: unit((18 / 14), em);
+@headingFontWeight: @bold;
+@headingLineHeight: unit((18 / 14), em);
 
 @h1: unit((28 / 14), rem);
 @h2: unit((24 / 14), rem);
@@ -388,22 +388,22 @@
 @greyBackground: #f4f4f4;
 @blackBackground: #f4f4f4;
 
-/* --- Colored Headers --- */
-@primaryHeaderColor: if(iscolor(@primaryTextColor), darken(@primaryTextColor, 5), @primaryTextColor);
-@secondaryHeaderColor: if(iscolor(@secondaryTextColor), darken(@secondaryTextColor, 5), @secondaryTextColor);
-@redHeaderColor: if(iscolor(@redTextColor), darken(@redTextColor, 5), @redTextColor);
-@oliveHeaderColor: if(iscolor(@oliveTextColor), darken(@oliveTextColor, 5), @oliveTextColor);
-@greenHeaderColor: if(iscolor(@greenTextColor), darken(@greenTextColor, 5), @greenTextColor);
-@yellowHeaderColor: if(iscolor(@yellowTextColor), darken(@yellowTextColor, 5), @yellowTextColor);
-@blueHeaderColor: if(iscolor(@blueTextColor), darken(@blueTextColor, 5), @blueTextColor);
-@tealHeaderColor: if(iscolor(@tealTextColor), darken(@tealTextColor, 5), @tealTextColor);
-@pinkHeaderColor: if(iscolor(@pinkTextColor), darken(@pinkTextColor, 5), @pinkTextColor);
-@violetHeaderColor: if(iscolor(@violetTextColor), darken(@violetTextColor, 5), @violetTextColor);
-@purpleHeaderColor: if(iscolor(@purpleTextColor), darken(@purpleTextColor, 5), @purpleTextColor);
-@orangeHeaderColor: if(iscolor(@orangeTextColor), darken(@orangeTextColor, 5), @orangeTextColor);
-@brownHeaderColor: if(iscolor(@brownTextColor), darken(@brownTextColor, 5), @brownTextColor);
-@greyHeaderColor: if(iscolor(@greyTextColor), darken(@greyTextColor, 5), @greyTextColor);
-@blackHeaderColor: if(iscolor(@blackTextColor), darken(@blackTextColor, 5), @blackTextColor);
+/* --- Colored Headings --- */
+@primaryHeadingColor: if(iscolor(@primaryTextColor), darken(@primaryTextColor, 5), @primaryTextColor);
+@secondaryHeadingColor: if(iscolor(@secondaryTextColor), darken(@secondaryTextColor, 5), @secondaryTextColor);
+@redHeadingColor: if(iscolor(@redTextColor), darken(@redTextColor, 5), @redTextColor);
+@oliveHeadingColor: if(iscolor(@oliveTextColor), darken(@oliveTextColor, 5), @oliveTextColor);
+@greenHeadingColor: if(iscolor(@greenTextColor), darken(@greenTextColor, 5), @greenTextColor);
+@yellowHeadingColor: if(iscolor(@yellowTextColor), darken(@yellowTextColor, 5), @yellowTextColor);
+@blueHeadingColor: if(iscolor(@blueTextColor), darken(@blueTextColor, 5), @blueTextColor);
+@tealHeadingColor: if(iscolor(@tealTextColor), darken(@tealTextColor, 5), @tealTextColor);
+@pinkHeadingColor: if(iscolor(@pinkTextColor), darken(@pinkTextColor, 5), @pinkTextColor);
+@violetHeadingColor: if(iscolor(@violetTextColor), darken(@violetTextColor, 5), @violetTextColor);
+@purpleHeadingColor: if(iscolor(@purpleTextColor), darken(@purpleTextColor, 5), @purpleTextColor);
+@orangeHeadingColor: if(iscolor(@orangeTextColor), darken(@orangeTextColor, 5), @orangeTextColor);
+@brownHeadingColor: if(iscolor(@brownTextColor), darken(@brownTextColor, 5), @brownTextColor);
+@greyHeadingColor: if(iscolor(@greyTextColor), darken(@greyTextColor, 5), @greyTextColor);
+@blackHeadingColor: if(iscolor(@blackTextColor), darken(@blackTextColor, 5), @blackTextColor);
 
 /* --- Colored Text --- */
 @primaryTextColor: @invertedTextColor;
@@ -680,28 +680,28 @@
 @positiveColor: @green;
 @positiveBackgroundColor: #fcfff5;
 @positiveBorderColor: #a3c293;
-@positiveHeaderColor: #1a531b;
+@positiveHeadingColor: #1a531b;
 @positiveTextColor: #2c662d;
 
 /* Negative */
 @negativeColor: @red;
 @negativeBackgroundColor: #fff6f6;
 @negativeBorderColor: #e0b4b4;
-@negativeHeaderColor: #912d2b;
+@negativeHeadingColor: #912d2b;
 @negativeTextColor: #9f3a38;
 
 /* Info */
 @infoColor: #31ccec;
 @infoBackgroundColor: #f8ffff;
 @infoBorderColor: #a9d5de;
-@infoHeaderColor: #0e566c;
+@infoHeadingColor: #0e566c;
 @infoTextColor: #276f86;
 
 /* Warning */
 @warningColor: #f2c037;
 @warningBorderColor: #c9ba9b;
 @warningBackgroundColor: #fffaf3;
-@warningHeaderColor: #794b02;
+@warningHeadingColor: #794b02;
 @warningTextColor: #573a08;
 
 /* -------------------
@@ -840,12 +840,12 @@
 
 /* Used to match floats with text */
 @lineHeightOffset: ((@lineHeight - 1em) / 2);
-@headerLineHeightOffset: ((@headerLineHeight - 1em) / 2);
+@headingLineHeightOffset: ((@headingLineHeight - 1em) / 2);
 
-/* Header Spacing */
-@headerTopMargin: e(%("calc(2rem - %d)", @headerLineHeightOffset));
-@headerBottomMargin: 1rem;
-@headerMargin: @headerTopMargin 0 @headerBottomMargin;
+/* Heading Spacing */
+@headingTopMargin: e(%("calc(2rem - %d)", @headingLineHeightOffset));
+@headingBottomMargin: 1rem;
+@headingMargin: @headingTopMargin 0 @headingBottomMargin;
 
 /* Minimum Mobile Width */
 @pageMinWidth: 320px;
@@ -854,13 +854,13 @@
 @successBackgroundColor: @positiveBackgroundColor;
 @successColor: @positiveColor;
 @successBorderColor: @positiveBorderColor;
-@successHeaderColor: @positiveHeaderColor;
+@successHeadingColor: @positiveHeadingColor;
 @successTextColor: @positiveTextColor;
 
 @errorBackgroundColor: @negativeBackgroundColor;
 @errorColor: @negativeColor;
 @errorBorderColor: @negativeBorderColor;
-@errorHeaderColor: @negativeHeaderColor;
+@errorHeadingColor: @negativeHeadingColor;
 @errorTextColor: @negativeTextColor;
 
 /* Responsive */

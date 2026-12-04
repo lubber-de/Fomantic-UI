@@ -62,12 +62,12 @@
 @contentBoxShadow: none;
 @contentBorder: none;
 
-/* Header */
-@headerMargin: "";
-@headerFontWeight: @bold;
-@headerFontSize: @relativeBig;
-@headerLineHeightOffset: (-(@lineHeight - 1em) / 2);
-@headerColor: @darkTextColor;
+/* Heading */
+@headingMargin: "";
+@headingFontWeight: @bold;
+@headingFontSize: @relativeBig;
+@headingLineHeightOffset: (-(@lineHeight - 1em) / 2);
+@headingColor: @darkTextColor;
 
 /* Metadata */
 @metaFontSize: @relativeMedium;
@@ -90,8 +90,8 @@
 @contentLinkHoverColor: "";
 @contentLinkTransition: color @defaultDuration @defaultEasing;
 
-@headerLinkColor: @headerColor;
-@headerLinkHoverColor: @linkHoverColor;
+@headingLinkColor: @headingColor;
+@headingLinkHoverColor: @linkHoverColor;
 
 @metaLinkColor: @lightTextColor;
 @metaLinkHoverColor: @textColor;
@@ -227,9 +227,9 @@
 /* Inverted */
 @invertedBackground: @black;
 @invertedContentDivider: @borderWidth solid rgb(255 255 255 / 0.15);
-@invertedHeaderColor: @invertedTextColor;
-@invertedHeaderLinkColor: @invertedTextColor;
-@invertedHeaderLinkHoverColor: @linkHoverColor;
+@invertedHeadingColor: @invertedTextColor;
+@invertedHeadingLinkColor: @invertedTextColor;
+@invertedHeadingLinkHoverColor: @linkHoverColor;
 @invertedDescriptionColor: @invertedMutedTextColor;
 @invertedMetaColor: @invertedLightTextColor;
 @invertedMetaLinkColor: @invertedLightTextColor;

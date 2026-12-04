@@ -64,11 +64,11 @@
     Loose Coupling
 -------------------- */
 & when (@variationSegmentInverted) {
-    /* Header */
-    .ui.inverted.segments .segment > .ui.header .sub.header,
-    .ui.inverted.segments .segment > .ui.header,
-    .ui.inverted.segment > .ui.header .sub.header,
-    .ui.inverted.segment > .ui.header {
+    /* Heading */
+    .ui.inverted.segments .segment > .ui.heading .sub.heading,
+    .ui.inverted.segments .segment > .ui.heading,
+    .ui.inverted.segment > .ui.heading .sub.heading,
+    .ui.inverted.segment > .ui.heading {
         color: @white;
     }
 }
@@ -1028,6 +1028,11 @@
             font-size: @s;
         }
     });
+}
+
+& when (@variationHeadingLegacyHeader) {
+    .header:extend(.heading all) {
+    }
 }
 
 @import (multiple, optional) "../../overrides.less";

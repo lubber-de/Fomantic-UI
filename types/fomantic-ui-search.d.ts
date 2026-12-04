@@ -399,9 +399,9 @@ declare namespace FomanticUI {
                 escape: (string: string, settings?: SearchSettings) => string;
 
                 /**
-                 * @default function(message, type, header)
+                 * @default function(message, type, heading)
                  */
-                message: (message: string, type?: string, header?: string) => string;
+                message: (message: string, type?: string, heading?: string) => string;
 
                 /**
                  * @default function(response, settings)
@@ -581,7 +581,7 @@ declare namespace FomanticUI {
                 /**
                  * @default 'No Results'
                  */
-                noResultsHeader: string;
+                noResultsHeading: string;
 
                 /**
                  * @default 'Your search returned no results'

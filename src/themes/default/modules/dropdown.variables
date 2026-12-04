@@ -76,13 +76,13 @@
 @subMenuBorderRadius: @borderRadius;
 @subMenuZIndex: 21;
 
-/* Menu Header */
-@menuHeaderColor: @darkTextColor;
-@menuHeaderFontSize: @relative11px;
-@menuHeaderFontWeight: @bold;
-@menuHeaderTextTransform: uppercase;
-@menuHeaderMargin: 1rem 0 0.75rem;
-@menuHeaderPadding: 0 @itemHorizontalPadding;
+/* Menu Heading */
+@menuHeadingColor: @darkTextColor;
+@menuHeadingFontSize: @relative11px;
+@menuHeadingFontWeight: @bold;
+@menuHeadingTextTransform: uppercase;
+@menuHeadingMargin: 1rem 0 0.75rem;
+@menuHeadingPadding: 0 @itemHorizontalPadding;
 
 /* Menu Divider */
 @menuDividerMargin: 0.5em 0;
@@ -433,7 +433,7 @@
 @invertedSelectedBackground: #3d3e3f;
 @invertedSelectedColor: @invertedMenuColor;
 
-@invertedMenuHeaderColor: @white;
+@invertedMenuHeadingColor: @white;
 @invertedItemDescriptionColor: @invertedUnselectedTextColor;
 
 @invertedMenuDividerBorder: @menuDividerSize solid @strongTransparentWhite;

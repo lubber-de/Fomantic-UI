@@ -165,30 +165,30 @@
     visibility: hidden;
 }
 
-& when (@variationCardHeader) {
-    .ui.cards > .card > .content > .header,
-    .ui.card > .content > .header {
+& when (@variationCardHeading) {
+    .ui.cards > .card > .content > .heading,
+    .ui.card > .content > .heading {
         display: block;
-        margin: @headerMargin;
-        font-family: @headerFont;
-        color: @headerColor;
+        margin: @headingMargin;
+        font-family: @headingFont;
+        color: @headingColor;
     }
 
-    /* Default Header Size */
-    .ui.cards > .card > .content > .header:not(.ui),
-    .ui.card > .content > .header:not(.ui) {
-        font-weight: @headerFontWeight;
-        font-size: @headerFontSize;
-        margin-top: @headerLineHeightOffset;
-        line-height: @headerLineHeight;
+    /* Default Heading Size */
+    .ui.cards > .card > .content > .heading:not(.ui),
+    .ui.card > .content > .heading:not(.ui) {
+        font-weight: @headingFontWeight;
+        font-size: @headingFontSize;
+        margin-top: @headingLineHeightOffset;
+        line-height: @headingLineHeight;
     }
 }
 
 & when (@variationCardDescription) {
     .ui.cards > .card > .content > .meta + .description,
-    .ui.cards > .card > .content > .header + .description,
+    .ui.cards > .card > .content > .heading + .description,
     .ui.card > .content > .meta + .description,
-    .ui.card > .content > .header + .description {
+    .ui.card > .content > .heading + .description {
         margin-top: @descriptionDistance;
     }
 }
@@ -315,15 +315,15 @@
     color: @contentLinkHoverColor;
 }
 
-& when (@variationCardHeader) {
-    /* Header */
-    .ui.cards > .card > .content > a.header,
-    .ui.card > .content > a.header {
-        color: @headerLinkColor;
+& when (@variationCardHeading) {
+    /* Heading */
+    .ui.cards > .card > .content > a.heading,
+    .ui.card > .content > a.heading {
+        color: @headingLinkColor;
     }
-    .ui.cards > .card > .content > a.header:hover,
-    .ui.card > .content > a.header:hover {
-        color: @headerLinkHoverColor;
+    .ui.cards > .card > .content > a.heading:hover,
+    .ui.card > .content > a.heading:hover {
+        color: @headingLinkHoverColor;
     }
 }
 
@@ -698,7 +698,7 @@
             .ui.basic.@{color}.card {
                 background: @l;
                 & when (@isVeryDark) {
-                    & .header,
+                    & .heading,
                     .content,
                     .meta,
                     .description {
@@ -1103,17 +1103,17 @@
         border-top: @invertedContentDivider;
     }
 
-    & when (@variationCardHeader) {
-        /* Header */
-        .ui.inverted.cards > .card > .content > .header,
-        .ui.inverted.card > .content > .header {
-            color: @invertedHeaderColor;
+    & when (@variationCardHeading) {
+        /* Heading */
+        .ui.inverted.cards > .card > .content > .heading,
+        .ui.inverted.card > .content > .heading {
+            color: @invertedHeadingColor;
         }
-        .ui.inverted.cards > .card > .content > a.header,
-        .ui.inverted.card > .content > a.header {
-            color: @invertedHeaderLinkColor;
+        .ui.inverted.cards > .card > .content > a.heading,
+        .ui.inverted.card > .content > a.heading {
+            color: @invertedHeadingLinkColor;
             &:hover {
-                color: @invertedHeaderLinkHoverColor;
+                color: @invertedHeadingLinkHoverColor;
             }
         }
     }
@@ -1177,6 +1177,11 @@
         .ui.inverted.loading.card::before {
             background: @loaderInvertedDimmerColor;
         }
+    }
+}
+
+& when (@variationHeadingLegacyHeader) {
+    .header:extend(.heading all) {
     }
 }
 

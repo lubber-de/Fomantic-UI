@@ -43,15 +43,15 @@
     border-radius: @borderRadius;
     box-shadow: @boxShadow;
 }
-.ui.popup > .header {
+.ui.popup > .heading {
     padding: 0;
-    font-family: @headerFont;
-    font-size: @headerFontSize;
-    line-height: @headerLineHeight;
-    font-weight: @headerFontWeight;
+    font-family: @headingFont;
+    font-size: @headingFontSize;
+    line-height: @headingLineHeight;
+    font-weight: @headingFontWeight;
 }
-.ui.popup > .header + .content {
-    padding-top: @headerDistance;
+.ui.popup > .heading + .content {
+    padding-top: @headingDistance;
 }
 
 .ui.popup::before {
@@ -766,9 +766,9 @@
         border: @invertedBorder;
         box-shadow: @invertedBoxShadow;
     }
-    .ui.inverted.popup .header {
-        background: @invertedHeaderBackground;
-        color: @invertedHeaderColor;
+    .ui.inverted.popup .heading {
+        background: @invertedHeadingBackground;
+        color: @invertedHeadingColor;
     }
     .ui.inverted.popup::before {
         background-color: @invertedArrowColor;
@@ -876,6 +876,11 @@
             }
         }
     });
+}
+
+& when (@variationHeadingLegacyHeader) {
+    .header:extend(.heading all) {
+    }
 }
 
 @import (multiple, optional) "../../overrides.less";

@@ -466,7 +466,7 @@
     margin: @toastMargin;
     color: @toastInvertedTextColor;
     background-color: @toastNeutralColor;
-    & > .content > .header {
+    & > .content > .heading {
         font-weight: bold;
         color: inherit;
         margin: 0;
@@ -729,6 +729,11 @@
     }
     100% {
         opacity: 0;
+    }
+}
+
+& when (@variationHeadingLegacyHeader) {
+    .header:extend(.heading all) {
     }
 }
 

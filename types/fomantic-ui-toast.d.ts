@@ -478,7 +478,7 @@ declare namespace FomanticUI {
                 content: string;
 
                 /**
-                 * @default 'header'
+                 * @default 'ui heading'
                  */
                 title: string;
             }

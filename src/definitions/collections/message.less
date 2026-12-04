@@ -45,17 +45,17 @@
      Content
 --------------- */
 
-/* Header */
-.ui.message .header {
-    display: @headerDisplay;
-    font-family: @headerFont;
-    font-weight: @headerFontWeight;
-    margin: @headerMargin;
+/* Heading */
+.ui.message .heading {
+    display: @headingDisplay;
+    font-family: @headingFont;
+    font-weight: @headingFontWeight;
+    margin: @headingMargin;
 }
 
 /* Default font size */
-.ui.message .header:not(.ui) {
-    font-size: @headerFontSize;
+.ui.message .heading:not(.ui) {
+    font-size: @headingFontSize;
 }
 
 /* Paragraph */
@@ -69,8 +69,8 @@
 .ui.message p:last-child {
     margin-bottom: 0;
 }
-.ui.message .header + p {
-    margin-top: @headerParagraphDistance;
+.ui.message .heading + p {
+    margin-top: @headingParagraphDistance;
 }
 
 /* List */
@@ -290,7 +290,7 @@
     @consequences: {
         @positive: {
             background: @positiveBackgroundColor;
-            header: @positiveHeaderColor;
+            heading: @positiveHeadingColor;
             boxShadow: @positiveBoxShadow;
             boxFloatShadow: @positiveBoxFloatingShadow;
             text: @positiveTextColor;
@@ -298,7 +298,7 @@
         };
         @negative: {
             background: @negativeBackgroundColor;
-            header: @negativeHeaderColor;
+            heading: @negativeHeadingColor;
             boxShadow: @negativeBoxShadow;
             boxFloatShadow: @negativeBoxFloatingShadow;
             text: @negativeTextColor;
@@ -306,7 +306,7 @@
         };
         @info: {
             background: @infoBackgroundColor;
-            header: @infoHeaderColor;
+            heading: @infoHeadingColor;
             boxShadow: @infoBoxShadow;
             boxFloatShadow: @infoBoxFloatingShadow;
             text: @infoTextColor;
@@ -314,7 +314,7 @@
         };
         @warning: {
             background: @warningBackgroundColor;
-            header: @warningHeaderColor;
+            heading: @warningHeadingColor;
             boxShadow: @warningBoxShadow;
             boxFloatShadow: @warningBoxFloatingShadow;
             text: @warningTextColor;
@@ -322,7 +322,7 @@
         };
         @error: {
             background: @errorBackgroundColor;
-            header: @errorHeaderColor;
+            heading: @errorHeadingColor;
             boxShadow: @errorBoxShadow;
             boxFloatShadow: @errorBoxFloatingShadow;
             text: @errorTextColor;
@@ -330,7 +330,7 @@
         };
         @success: {
             background: @successBackgroundColor;
-            header: @successHeaderColor;
+            heading: @successHeadingColor;
             boxShadow: @successBoxShadow;
             boxFloatShadow: @successBoxFloatingShadow;
             text: @successTextColor;
@@ -343,7 +343,7 @@
     each(@variationMessageConsequences, {
         @color: @value;
         @bg: @consequences[@@color][background];
-        @hd: @consequences[@@color][header];
+        @hd: @consequences[@@color][heading];
         @bs: @consequences[@@color][boxShadow];
         @bfs: @consequences[@@color][boxFloatShadow];
         @t: @consequences[@@color][text];
@@ -363,12 +363,12 @@
                 box-shadow: @bfs;
             }
         }
-        .ui.@{color}.message .header {
+        .ui.@{color}.message .heading {
             color: @hd;
         }
         & when (@variationMessageInverted) {
             .ui.inverted.@{color}.message,
-            .ui.inverted.@{color}.message .header {
+            .ui.inverted.@{color}.message .heading {
                 color: @it;
             }
         }
@@ -378,7 +378,7 @@
     each(@variationMessageColors, {
         @color: @value;
         @bg: @colors[@@color][background];
-        @hd: @colors[@@color][header];
+        @hd: @colors[@@color][heading];
         @bs: @colors[@@color][boxShadow];
         @bfs: @colors[@@color][boxFloatShadow];
         @t: @colors[@@color][text];
@@ -409,7 +409,7 @@
             }
         }
 
-        .ui.@{color}.message .header {
+        .ui.@{color}.message .heading {
             & when not (@isVeryDark) {
                 color: @hd;
             }
@@ -441,6 +441,11 @@
             font-size: @@s;
         }
     });
+}
+
+& when (@variationHeadingLegacyHeader) {
+    .heading:extend(.heading all) {
+    }
 }
 
 @import (multiple, optional) "../../overrides.less";

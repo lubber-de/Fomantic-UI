@@ -91,23 +91,23 @@
 }
 
 /* --------------
-     Header
+     Heading
 --------------- */
 
-.ui.modal > .header {
+.ui.modal > .heading {
     display: block;
-    font-family: @headerFontFamily;
-    background: @headerBackground;
-    margin: @headerMargin;
-    padding: @headerPadding;
-    box-shadow: @headerBoxShadow;
-    color: @headerColor;
-    border-bottom: @headerBorder;
+    font-family: @headingFontFamily;
+    background: @headingBackground;
+    margin: @headingMargin;
+    padding: @headingPadding;
+    box-shadow: @headingBoxShadow;
+    color: @headingColor;
+    border-bottom: @headingBorder;
 }
-.ui.modal > .header:not(.ui) {
-    font-size: @headerFontSize;
-    line-height: @headerLineHeight;
-    font-weight: @headerFontWeight;
+.ui.modal > .heading:not(.ui) {
+    font-size: @headingFontSize;
+    line-height: @headingLineHeight;
+    font-weight: @headingFontWeight;
 }
 
 /* --------------
@@ -263,7 +263,7 @@
 & when (@variationModalClose) {
     /* Tablet and Mobile */
     @media only screen and (max-width: @largestTabletScreen) {
-        .ui.modal > .close + .header {
+        .ui.modal > .close + .heading {
             padding-right: @closeHitbox;
         }
 
@@ -277,11 +277,11 @@
 
 /* Mobile */
 @media only screen and (max-width: @largestMobileScreen) {
-    .ui.modal > .header {
-        padding: @mobileHeaderPadding;
+    .ui.modal > .heading {
+        padding: @mobileHeadingPadding;
     }
     & when (@variationModalClose) {
-        .ui.modal > .close + .header {
+        .ui.modal > .close + .heading {
             padding-right: @closeHitbox;
         }
     }
@@ -357,18 +357,18 @@
         box-shadow: none !important;
         color: @basicModalColor;
     }
-    .ui.ui.modal > .basic.header,
+    .ui.ui.modal > .basic.heading,
     .ui.ui.modal > .basic.actions,
-    .ui.basic.modal > .header,
+    .ui.basic.modal > .heading,
     .ui.basic.modal > .content,
     .ui.basic.modal > .actions {
         background-color: transparent;
     }
-    .ui.modal > .basic.header {
+    .ui.modal > .basic.heading {
         border-bottom: none;
     }
-    .ui.basic.modal > .header {
-        color: @basicModalHeaderColor;
+    .ui.basic.modal > .heading {
+        color: @basicModalHeadingColor;
         border-bottom: none;
     }
     & when (@variationModalClose) {
@@ -381,8 +381,8 @@
     .ui.inverted.dimmer > .basic.modal {
         color: @basicInvertedModalColor;
     }
-    .ui.inverted.dimmer > .ui.basic.modal > .header {
-        color: @basicInvertedModalHeaderColor;
+    .ui.inverted.dimmer > .ui.basic.modal > .heading {
+        color: @basicInvertedModalHeadingColor;
     }
 }
 
@@ -540,8 +540,8 @@
         }
     }
     & when (@variationModalClose) {
-        .ui.modal > .close.inside + .header:not(.centered, .center, .icon),
-        .ui.fullscreen.modal > .close + .header:not(.centered, .center, .icon) {
+        .ui.modal > .close.inside + .heading:not(.centered, .center, .icon),
+        .ui.fullscreen.modal > .close + .heading:not(.centered, .center, .icon) {
             padding-right: @closeHitbox;
         }
         .ui.modal > .close.inside,
@@ -567,7 +567,7 @@
 }
 & when not (@variationModalSizes = false) {
     each(@variationModalSizes, {
-        @hs: @{value}HeaderSize;
+        @hs: @{value}HeadingSize;
         @mw: @{value}MobileWidth;
         @mm: @{value}MobileMargin;
         @tw: @{value}TabletWidth;
@@ -578,7 +578,7 @@
         @lm: @{value}LargeMonitorMargin;
         @ww: @{value}WidescreenMonitorWidth;
         @wm: @{value}WidescreenMonitorMargin;
-        .ui.@{value}.modal > .header:not(.ui) {
+        .ui.@{value}.modal > .heading:not(.ui) {
             font-size: @@hs;
         }
         @media only screen and (max-width: @largestMobileScreen) {
@@ -623,10 +623,10 @@
         background: @invertedBackground;
     }
 
-    .ui.inverted.modal > .header,
+    .ui.inverted.modal > .heading,
     .ui.inverted.modal > .content {
         background: @invertedBackground;
-        color: @invertedHeaderColor;
+        color: @invertedHeadingColor;
     }
     & when (@variationModalActions) {
         .ui.inverted.modal > .actions {
@@ -653,6 +653,11 @@
         .ui.inverted.fullscreen.modal > .close {
             color: @invertedCloseColor;
         }
+    }
+}
+
+& when (@variationHeadingLegacyHeader) {
+    .header:extend(.heading all) {
     }
 }
 

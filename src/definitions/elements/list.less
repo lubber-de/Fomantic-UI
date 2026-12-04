@@ -191,15 +191,15 @@ ol.ui.list ol li,
     margin-left: 0;
     padding-left: 0;
 }
-& when (@variationListHeader) {
-    /* Header */
-    .ui.list .list > .item .header,
-    .ui.list > .item .header {
+& when (@variationListHeading) {
+    /* Heading */
+    .ui.list .list > .item .heading,
+    .ui.list > .item .heading {
         display: block;
         margin: 0;
-        font-family: @itemHeaderFontFamily;
-        font-weight: @itemHeaderFontWeight;
-        color: @itemHeaderColor;
+        font-family: @itemHeadingFontFamily;
+        font-weight: @itemHeadingFontWeight;
+        color: @itemHeadingColor;
     }
 }
 
@@ -239,16 +239,16 @@ ol.ui.list ol li,
     }
 }
 
-& when (@variationListHeader) {
-    /* Header Link */
-    .ui.list .list > .item a.header,
-    .ui.list > .item a.header {
+& when (@variationListHeading) {
+    /* Heading Link */
+    .ui.list .list > .item a.heading,
+    .ui.list > .item a.heading {
         cursor: pointer;
-        color: @itemHeaderLinkColor !important;
+        color: @itemHeadingLinkColor !important;
     }
-    .ui.list .list > .item > a.header:hover,
-    .ui.list > .item > a.header:hover {
-        color: @itemHeaderLinkHoverColor !important;
+    .ui.list .list > .item > a.heading:hover,
+    .ui.list > .item > a.heading:hover {
+        color: @itemHeadingLinkHoverColor !important;
     }
 }
 
@@ -414,10 +414,10 @@ ol.ui.list ol li,
             color: @invertedIconLinkColor;
         }
     }
-    & when (@variationListHeader) {
-        .ui.inverted.list .list > .item .header,
-        .ui.inverted.list > .item .header {
-            color: @invertedHeaderColor;
+    & when (@variationListHeading) {
+        .ui.inverted.list .list > .item .heading,
+        .ui.inverted.list > .item .heading {
+            color: @invertedHeadingColor;
         }
     }
     & when (@variationListDescription) {
@@ -1028,6 +1028,11 @@ ol.ui.list ol li,
             }
         }
     });
+}
+
+& when (@variationHeadingLegacyHeader) {
+    .header:extend(.heading all) {
+    }
 }
 
 @import (multiple, optional) "../../overrides.less";

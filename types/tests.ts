@@ -160,7 +160,7 @@ $.fn.toast.settings.progressUp = true;
 $.fn.toast.settings.class = 'info';
 $.fn.toast.settings.showIcon = true;
 $.fn.toast.settings.className.box = 'toast-box'; // removes shadow
-$.fn.toast.settings.className.title = 'header'; // smaller font size
+$.fn.toast.settings.className.title = 'heading'; // smaller font size
 $.fn.toast.settings.className.icon = 'icon'; // top position again
 $.fn.toast.settings.transition.closeEasing = 'easeOutBounce';
 
@@ -175,7 +175,7 @@ $.toast({
     class: 'info',
     className: {
         box: 'toast-box',
-        title: 'header',
+        title: 'heading',
         icon: 'icon',
     },
     transition: {

@@ -147,7 +147,7 @@ declare namespace FomanticUI {
         // region Config Template Settings
 
         /**
-         * Content of the flyout header.
+         * Content of the flyout heading.
          * @default ''
          */
         title: string;
@@ -343,9 +343,9 @@ declare namespace FomanticUI {
                 flyout: string;
 
                 /**
-                 * @default '.ui.header'
+                 * @default '.ui.heading'
                  */
-                header: string;
+                heading: string;
 
                 /**
                  * @default '.content'
@@ -385,9 +385,9 @@ declare namespace FomanticUI {
                 close: string;
 
                 /**
-                 * @default 'ui header'
+                 * @default 'ui heading'
                  */
-                header: string;
+                heading: string;
 
                 /**
                  * @default 'content'

@@ -1026,18 +1026,18 @@
                             module.error(error.noTemplate, false);
                         }
                     } else if (settings.showNoResults) {
-                        html = module.displayMessage(error.noResults, 'empty', error.noResultsHeader);
+                        html = module.displayMessage(error.noResults, 'empty', error.noResultsHeading);
                     }
                     settings.onResults.call(element, response);
 
                     return html;
                 },
 
-                displayMessage: function (text, type = 'standard', header = false) {
-                    module.debug('Displaying message', text, type, header);
-                    module.addResults(settings.templates.message(text, type, header));
+                displayMessage: function (text, type = 'standard', heading = false) {
+                    module.debug('Displaying message', text, type, heading);
+                    module.addResults(settings.templates.message(text, type, heading));
 
-                    return settings.templates.message(text, type, header);
+                    return settings.templates.message(text, type, heading);
                 },
 
                 setting: function (name, value) {
@@ -1291,7 +1291,7 @@
 
         error: {
             source: 'Cannot search. No source used, and Fomantic API module was not included',
-            noResultsHeader: 'No Results',
+            noResultsHeading: 'No Results',
             noResults: 'Your search returned no results',
             noTemplate: 'A valid template name was not specified.',
             oldSearchSyntax: 'searchFullText setting has been renamed fullTextSearch for consistency, please adjust your settings.',
@@ -1362,14 +1362,14 @@
 
                 return string;
             },
-            message: function (message, type, header) {
+            message: function (message, type, heading) {
                 let html = '';
                 if (message !== undefined && type !== undefined) {
                     html += ''
                         + '<div class="message ' + type + '">';
-                    if (header) {
+                    if (heading) {
                         html += ''
-                            + '<div class="header">' + header + '</div>';
+                            + '<div class="heading">' + heading + '</div>';
                     }
                     html += ' <div class="description">' + message + '</div>';
                     html += '</div>';

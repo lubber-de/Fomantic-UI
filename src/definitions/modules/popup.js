@@ -1441,7 +1441,7 @@
                 if (text !== undefined) {
                     if (text.title) {
                         text.title = escape(text.title);
-                        html += '<div class="header">' + text.title + '</div>';
+                        html += '<div class="heading">' + text.title + '</div>';
                     }
                     if (text.content) {
                         text.content = escape(text.content);

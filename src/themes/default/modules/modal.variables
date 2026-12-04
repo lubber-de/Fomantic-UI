@@ -29,18 +29,18 @@
     -1px 2px 2px rgb(0 0 0 / 0.3),
     1px 2px 2px rgb(0 0 0 / 0.3);
 
-/* Header */
-@headerMargin: 0;
-@headerVerticalPadding: 1.25rem;
-@headerHorizontalPadding: 1.5rem;
-@headerPadding: @headerVerticalPadding @headerHorizontalPadding;
-@headerBackground: @white;
-@headerColor: @darkTextColor;
-@headerFontSize: @huge;
-@headerBoxShadow: none;
-@headerFontWeight: @bold;
-@headerFontFamily: @headerFont;
-@headerBorder: 1px solid @borderColor;
+/* Heading */
+@headingMargin: 0;
+@headingVerticalPadding: 1.25rem;
+@headingHorizontalPadding: 1.5rem;
+@headingPadding: @headingVerticalPadding @headingHorizontalPadding;
+@headingBackground: @white;
+@headingColor: @darkTextColor;
+@headingFontSize: @huge;
+@headingBoxShadow: none;
+@headingFontWeight: @bold;
+@headingFontFamily: @headingFont;
+@headingBorder: 1px solid @borderColor;
 
 /* Content */
 @contentFontSize: 1em;
@@ -69,12 +69,12 @@
 @buttonLeftDistance: @buttonCenteredDistance;
 
 /* Inner Close Position (Tablet/Mobile) */
-@innerCloseTop: (@headerVerticalPadding - @closeHitBoxOffset + (@lineHeight - 1em));
+@innerCloseTop: (@headingVerticalPadding - @closeHitBoxOffset + (@lineHeight - 1em));
 @innerCloseRight: 1rem;
 @innerCloseColor: @textColor;
 
 /* Mobile Positions */
-@mobileHeaderPadding: 0.75rem 1rem;
+@mobileHeadingPadding: 0.75rem 1rem;
 @mobileContentPadding: 1rem;
 @mobileImagePadding: 0 0 1rem;
 @mobileDescriptionPadding: 1rem 0;
@@ -115,14 +115,14 @@
 -------------------- */
 
 /* Basic */
-@basicModalHeaderColor: @white;
+@basicModalHeadingColor: @white;
 @basicModalColor: @white;
 @basicModalCloseTop: 1rem;
 @basicModalCloseRight: 1.5rem;
 @basicInnerCloseColor: @white;
 
 @basicInvertedModalColor: @textColor;
-@basicInvertedModalHeaderColor: @darkTextColor;
+@basicInvertedModalHeadingColor: @darkTextColor;
 
 /* Aligned */
 @topAlignedMargin: 5vh;
@@ -154,7 +154,7 @@
 @massiveRatio: 1.8;
 
 /* Derived Responsive Sizes */
-@miniHeaderSize: 1.3em;
+@miniHeadingSize: 1.3em;
 @miniMobileWidth: @mobileWidth;
 @miniTabletWidth: (@tabletWidth * @miniRatio);
 @miniComputerWidth: (@computerWidth * @miniRatio);
@@ -167,7 +167,7 @@
 @miniLargeMonitorMargin: 0;
 @miniWidescreenMonitorMargin: 0;
 
-@tinyHeaderSize: 1.3em;
+@tinyHeadingSize: 1.3em;
 @tinyMobileWidth: @mobileWidth;
 @tinyTabletWidth: (@tabletWidth * @tinyRatio);
 @tinyComputerWidth: (@computerWidth * @tinyRatio);
@@ -180,7 +180,7 @@
 @tinyLargeMonitorMargin: 0;
 @tinyWidescreenMonitorMargin: 0;
 
-@smallHeaderSize: 1.3em;
+@smallHeadingSize: 1.3em;
 @smallMobileWidth: @mobileWidth;
 @smallTabletWidth: (@tabletWidth * @smallRatio);
 @smallComputerWidth: (@computerWidth * @smallRatio);
@@ -193,7 +193,7 @@
 @smallLargeMonitorMargin: 0;
 @smallWidescreenMonitorMargin: 0;
 
-@largeHeaderSize: 1.6em;
+@largeHeadingSize: 1.6em;
 @largeMobileWidth: @mobileWidth;
 @largeTabletWidth: @tabletWidth;
 @largeComputerWidth: (@computerWidth * @largeRatio);
@@ -206,7 +206,7 @@
 @largeLargeMonitorMargin: 0;
 @largeWidescreenMonitorMargin: 0;
 
-@bigHeaderSize: 1.6em;
+@bigHeadingSize: 1.6em;
 @bigMobileWidth: @mobileWidth;
 @bigTabletWidth: @tabletWidth;
 @bigComputerWidth: (@computerWidth * @bigRatio);
@@ -219,7 +219,7 @@
 @bigLargeMonitorMargin: 0;
 @bigWidescreenMonitorMargin: 0;
 
-@hugeHeaderSize: 1.6em;
+@hugeHeadingSize: 1.6em;
 @hugeMobileWidth: @mobileWidth;
 @hugeTabletWidth: @tabletWidth;
 @hugeComputerWidth: (@computerWidth * @hugeRatio);
@@ -232,7 +232,7 @@
 @hugeLargeMonitorMargin: 0;
 @hugeWidescreenMonitorMargin: 0;
 
-@massiveHeaderSize: 1.8em;
+@massiveHeadingSize: 1.8em;
 @massiveMobileWidth: @mobileWidth;
 @massiveTabletWidth: @tabletWidth;
 @massiveComputerWidth: (@computerWidth * @massiveRatio);
@@ -250,8 +250,8 @@
 -------------------- */
 @invertedBackground: @fullBlack;
 @invertedCloseColor: @white;
-@invertedHeaderColor: @white;
-@invertedHeaderBackgroundColor: @darkTextColor;
+@invertedHeadingColor: @white;
+@invertedHeadingBackgroundColor: @darkTextColor;
 @invertedActionBackground: #191a1b;
 @invertedActionBorder: 1px solid rgb(34 36 38 / 0.85);
 @invertedActionColor: @white;

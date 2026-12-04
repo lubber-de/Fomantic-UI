@@ -45,9 +45,9 @@
 
 /* Scrolling Content */
 @contentMinHeight: calc(100dvh - 9.1rem);
-@contentMinHeightWithoutHeader: calc(100dvh - 4.7rem);
+@contentMinHeightWithoutHeading: calc(100dvh - 4.7rem);
 @scrollingContentMaxHeight: @contentMinHeight;
-@scrollingContentMaxHeightWithoutHeader: @contentMinHeightWithoutHeader;
+@scrollingContentMaxHeightWithoutHeading: @contentMinHeightWithoutHeading;
 @scrollingContentMaxHeightTopBottom: calc(80dvh - 9.1rem);
 
 /* Close Icon */
@@ -61,15 +61,15 @@
 @closeTop: 1.25rem;
 @closeRight: 1.5rem;
 
-/* Header */
-@headerMargin: 0;
-@headerVerticalPadding: 1.25rem;
-@headerHorizontalPadding: 1.5rem;
-@headerPadding: @headerVerticalPadding @headerHorizontalPadding;
-@headerBackground: @white;
-@headerColor: @darkTextColor;
-@headerBoxShadow: none;
-@headerBorder: 1px solid @borderColor;
+/* Heading */
+@headingMargin: 0;
+@headingVerticalPadding: 1.25rem;
+@headingHorizontalPadding: 1.5rem;
+@headingPadding: @headingVerticalPadding @headingHorizontalPadding;
+@headingBackground: @white;
+@headingColor: @darkTextColor;
+@headingBoxShadow: none;
+@headingBorder: 1px solid @borderColor;
 
 /* Content */
 @contentFontSize: 1em;
@@ -96,7 +96,7 @@
 -------------------- */
 @invertedBackground: @fullBlack;
 @invertedCloseColor: @white;
-@invertedHeaderColor: @white;
+@invertedHeadingColor: @white;
 @invertedActionBackground: #191a1b;
 @invertedActionBorder: 1px solid rgb(34 36 38 / 0.85);
 @invertedActionColor: @white;

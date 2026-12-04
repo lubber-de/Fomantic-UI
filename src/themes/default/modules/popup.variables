@@ -32,12 +32,12 @@
 @boxArrowOffset: 0;
 @popupDistanceAway: @arrowSize;
 
-/* Header */
-@headerFontFamily: @headerFont;
-@headerFontWeight: @bold;
-@headerFontSize: @relativeLarge;
-@headerDistance: @relative7px;
-@headerLineHeight: 1.2;
+/* Heading */
+@headingFontFamily: @headingFont;
+@headingFontWeight: @bold;
+@headingFontSize: @relativeLarge;
+@headingDistance: @relative7px;
+@headingLineHeight: 1.2;
 
 /* Content Border */
 @border: @borderWidth solid @borderColor;
@@ -137,8 +137,8 @@
 @invertedBorder: none;
 @invertedBoxShadow: none;
 
-@invertedHeaderBackground: none;
-@invertedHeaderColor: @white;
+@invertedHeadingBackground: none;
+@invertedHeadingColor: @white;
 @invertedArrowColor: @invertedBackground;
 
 /* Arrow color by position */

@@ -1,8 +1,8 @@
 /* -------------------
-       Header
+       Heading
 -------------------- */
 
-@headerFont:
+@headingFont:
     "Source Sans Pro",
     Helvetica Neue,
     Helvetica,

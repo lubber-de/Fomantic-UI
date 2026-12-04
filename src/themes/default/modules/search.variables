@@ -49,8 +49,8 @@
 @resultImageMargin: 0 6em 0 0;
 
 /* Result Content */
-@resultTitleFont: @headerFont;
-@resultTitleMargin: -@headerLineHeightOffset 0 0;
+@resultTitleFont: @headingFont;
+@resultTitleMargin: -@headingLineHeightOffset 0 0;
 @resultTitleFontWeight: @bold;
 @resultTitleFontSize: @relativeMedium;
 @resultTitleColor: @darkTextColor;
@@ -79,9 +79,9 @@
 /* Special Message */
 @messageVerticalPadding: 1em;
 @messageHorizontalPadding: 1em;
-@messageHeaderFontSize: @medium;
-@messageHeaderFontWeight: @bold;
-@messageHeaderColor: @textColor;
+@messageHeadingFontSize: @medium;
+@messageHeadingFontWeight: @bold;
+@messageHeadingColor: @textColor;
 @messageDescriptionDistance: 0.25rem;
 @messageDescriptionFontSize: 1em;
 @messageDescriptionColor: @textColor;

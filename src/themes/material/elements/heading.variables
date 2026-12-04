@@ -1,15 +1,15 @@
 /* -------------------
-       Header
+       Heading
 -------------------- */
 
-@headerFont: "Roboto", Arial, sans-serif;
+@headingFont: "Roboto", Arial, sans-serif;
 @fontWeight: normal;
 
 @iconSize: 2em;
 @iconOffset: 0.2em;
 @iconAlignment: top;
 
-@subHeaderFontSize: 1rem;
+@subtitleFontSize: 1rem;
 
 /* HTML Headings */
 @h1: 2.25rem;

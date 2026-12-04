@@ -10,9 +10,9 @@
 @itemVerticalPadding: 1em;
 @itemHorizontalPadding: 1.5em;
 
-@menuHeaderFontSize: @small;
-@menuHeaderFontWeight: bold;
-@menuHeaderTextTransform: none;
+@menuHeadingFontSize: @small;
+@menuHeadingFontWeight: bold;
+@menuHeadingTextTransform: none;
 
 @selectionBorderEmWidth: 0;
 @selectionItemDivider: none;

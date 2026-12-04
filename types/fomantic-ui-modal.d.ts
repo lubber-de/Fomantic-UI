@@ -393,7 +393,7 @@ declare namespace FomanticUI {
 
             interface Selectors {
                 /**
-                 * @default '> .header'
+                 * @default '> .heading'
                  */
                 title: string;
 
@@ -500,7 +500,7 @@ declare namespace FomanticUI {
                 modal: string;
 
                 /**
-                 * @default 'header'
+                 * @default 'heading'
                  */
                 title: string;
 

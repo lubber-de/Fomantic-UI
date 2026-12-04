@@ -51,10 +51,10 @@
 @contentVerticalAlign: top;
 @contentColor: @textColor;
 
-/* Header */
-@itemHeaderFontFamily: @headerFont;
-@itemHeaderFontWeight: @bold;
-@itemHeaderColor: @textColor;
+/* Heading */
+@itemHeadingFontFamily: @headingFont;
+@itemHeadingFontWeight: @bold;
+@itemHeadingColor: @textColor;
 
 /* Description */
 @itemDescriptionColor: rgb(0 0 0 / 0.7);
@@ -63,9 +63,9 @@
 @itemLinkColor: @linkColor;
 @itemLinkHoverColor: @linkHoverColor;
 
-/* Header Link */
-@itemHeaderLinkColor: @itemLinkColor;
-@itemHeaderLinkHoverColor: @itemLinkHoverColor;
+/* Heading Link */
+@itemHeadingLinkColor: @itemLinkColor;
+@itemHeadingLinkHoverColor: @itemLinkHoverColor;
 
 /* Linked Icon */
 @itemLinkIconColor: @lightTextColor;
@@ -95,7 +95,7 @@
 
 /* Inverted */
 @invertedListIconColor: @invertedLightTextColor;
-@invertedHeaderColor: @invertedTextColor;
+@invertedHeadingColor: @invertedTextColor;
 @invertedDescriptionColor: @invertedLightTextColor;
 @invertedItemLinkColor: @invertedTextColor;
 @invertedItemLinkHoverColor: @linkHoverColor;
@@ -214,13 +214,13 @@
 /* Relaxed */
 @relaxedItemVerticalPadding: @relative6px;
 @relaxedChildItemVerticalPadding: @relative3px;
-@relaxedHeaderMargin: 0.25rem;
+@relaxedHeadingMargin: 0.25rem;
 @relaxedHorizontalPadding: 1rem;
 
 /* Very Relaxed */
 @veryRelaxedItemVerticalPadding: @relative12px;
 @veryRelaxedChildItemVerticalPadding: @relative4px;
-@veryRelaxedHeaderMargin: 0.5rem;
+@veryRelaxedHeadingMargin: 0.5rem;
 @veryRelaxedHorizontalPadding: 1.5rem;
 
 @miniListSize: @relativeMini;

@@ -13,12 +13,12 @@
 
 @menuPadding: @relative5px 0;
 
-@menuHeaderMargin: 0;
-@menuHeaderPadding: @relative6px @itemHorizontalPadding;
-@menuHeaderFontSize: @relative12px;
-@menuHeaderTextTransform: none;
-@menuHeaderFontWeight: normal;
-@menuHeaderColor: #767676;
+@menuHeadingMargin: 0;
+@menuHeadingPadding: @relative6px @itemHorizontalPadding;
+@menuHeadingFontSize: @relative12px;
+@menuHeadingTextTransform: none;
+@menuHeadingFontWeight: normal;
+@menuHeadingColor: #767676;
 
 @menuDividerMargin: @relative8px 0;
 

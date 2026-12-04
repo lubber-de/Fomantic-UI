@@ -111,7 +111,7 @@
                     }
                     $module.addClass(settings.class);
                     if (settings.title !== '') {
-                        $module.find(selector.header).html(module.helpers.escape(settings.title, settings)).addClass(settings.classTitle);
+                        $module.find(selector.heading).html(module.helpers.escape(settings.title, settings)).addClass(settings.classTitle);
                     }
                     if (settings.content !== '') {
                         $module.find(selector.content).html(module.helpers.escape(settings.content, settings)).addClass(settings.classContent);
@@ -193,7 +193,7 @@
                         if (settings.title !== '') {
                             const titleId = '_' + module.get.id() + 'title';
                             $module.attr('aria-labelledby', titleId);
-                            $('<div/>', { class: className.header, id: titleId }).appendTo($module);
+                            $('<div/>', { class: className.heading, id: titleId }).appendTo($module);
                         }
                         if (settings.content !== '') {
                             const descId = '_' + module.get.id() + 'desc';
@@ -1216,7 +1216,7 @@
         className: {
             flyout: 'ui flyout',
             close: 'close icon',
-            header: 'ui header',
+            heading: 'ui heading',
             content: 'content',
             actions: 'actions',
             active: 'active',
@@ -1247,7 +1247,7 @@
             omitted: 'script, link, style, .ui.modal, .ui.dimmer, .ui.nag, .ui.fixed',
             pusher: '.pusher',
             flyout: '.ui.flyout',
-            header: '.ui.header',
+            heading: '.ui.heading',
             content: '.content',
             actions: '.actions',
             close: '.close',
