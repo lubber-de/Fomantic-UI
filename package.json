@@ -27,10 +27,8 @@
   "scripts": {
     "build": "gulp build",
     "changelog": "auto-changelog -p",
-    "lint": "biome lint . --error-on-warnings && yarn stylelint",
-    "lint-fix": "biome lint --write . --error-on-warnings && yarn stylelint-fix",
-    "stylelint": "stylelint \"**/*.{css,less,overrides,variables}\"",
-    "stylelint-fix": "stylelint \"**/*.{css,less,overrides,variables}\" --fix"
+    "lint": "biome lint . --error-on-warnings && stylelint \"**/*.{css,less,overrides,variables}\"",
+    "lint-fix": "biome lint --write . --error-on-warnings && stylelint \"**/*.{css,less,overrides,variables}\" --fix"
   },
   "dependencies": {
     "@fomantic/better-console": "^1.0.2",
